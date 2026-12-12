@@ -17,6 +17,15 @@ export function CardHeader() {
           I build practical products that turn complex tasks into clear, useful
           experiences.
         </p>
+        <a
+          href="https://github.com/misbahiqbal68/misbah-iqbal"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-fit text-sm text-primary-foreground underline underline-offset-4 decoration-primary-foreground/50 transition-colors hover:decoration-primary-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-foreground"
+        >
+          See this site&apos;s code on GitHub
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
       </div>
     </header>
   )
