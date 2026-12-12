@@ -42,7 +42,7 @@ export function CardAbout() {
             Aceva
             <ArrowUpRight
               aria-hidden="true"
-              className="size-5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              className="size-5 text-primary transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
             />
           </span>
           <span className="text-pretty text-sm leading-relaxed text-muted-foreground">
