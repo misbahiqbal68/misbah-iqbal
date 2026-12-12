@@ -1,6 +1,6 @@
 export function CardHeader() {
   return (
-    <header className="flex flex-col gap-10 bg-primary px-6 py-10 text-primary-foreground sm:px-10 sm:py-12 md:w-5/12 md:justify-between">
+    <header className="flex flex-col gap-12 bg-primary px-6 py-10 text-primary-foreground sm:px-10 sm:py-12 md:w-5/12 md:justify-between md:gap-10">
       <div
         aria-hidden="true"
         className="flex size-14 items-center justify-center rounded-full border border-primary-foreground/40 font-mono text-lg tracking-tight"

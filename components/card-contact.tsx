@@ -44,9 +44,9 @@ export function CardContact() {
               {...(external
                 ? { target: '_blank', rel: 'noopener noreferrer' }
                 : {})}
-              className="flex items-center gap-3 rounded-lg px-3 py-2 -mx-3 text-foreground transition-colors hover:bg-secondary hover:text-secondary-foreground focus-visible:outline-2 focus-visible:outline-ring"
+              className="group flex items-center gap-3 rounded-lg px-3 py-2 -mx-3 text-foreground transition-colors hover:bg-secondary hover:text-secondary-foreground focus-visible:outline-2 focus-visible:outline-ring"
             >
-              <Icon className="size-5 shrink-0 text-primary" />
+              <Icon className="size-5 shrink-0 text-muted-foreground transition-colors group-hover:text-primary group-focus-visible:text-primary" />
               <span className="sr-only">{label}: </span>
               <span className="break-all font-mono text-sm">{value}</span>
               {external && <span className="sr-only">(opens in a new tab)</span>}
